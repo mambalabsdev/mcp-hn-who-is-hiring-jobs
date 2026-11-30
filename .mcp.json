@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-hn-who-is-hiring-jobs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-hn-who-is-hiring-jobs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
