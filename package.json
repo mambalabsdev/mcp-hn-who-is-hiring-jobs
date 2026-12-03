@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-hn-who-is-hiring-jobs",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for Hacker News Who Is Hiring Jobs: job posts from the monthly HN hiring threads as rows.",
   "type": "module",
   "bin": {
