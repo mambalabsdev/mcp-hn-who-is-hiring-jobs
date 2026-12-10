@@ -1,0 +1,51 @@
+{
+  "name": "mamba-hn-who-is-hiring-jobs",
+  "displayName": "Hacker News Who Is Hiring Jobs",
+  "version": "1.0.3",
+  "description": "MCP server for Hacker News Who Is Hiring Jobs: job posts from the monthly HN hiring threads as rows.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/hn-who-is-hiring-jobs",
+  "repository": "https://github.com/mambalabsdev/mcp-hn-who-is-hiring-jobs",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hacker-news",
+    "who-is-hiring",
+    "hn",
+    "jobs",
+    "hiring",
+    "startups",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/hn-who-is-hiring-jobs",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-hn-who-is-hiring-jobs/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-hn-who-is-hiring-jobs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-hn-who-is-hiring-jobs@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
