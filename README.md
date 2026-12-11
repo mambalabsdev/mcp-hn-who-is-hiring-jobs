@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Hacker News Who Is Hiring Jobs actor on Apify. HN hiring threads as rows.
 
+![Hacker News Who Is Hiring Jobs output sample](docs/screenshots/hn-who-is-hiring-jobs.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
