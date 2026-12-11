@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Hacker News Who Is Hiring Jobs actor on Apify. 
 
 ## What it does
 
-Takes months (or latest) and optional keyword, remote, and visa filters, and returns one row per job post from the Hacker News Who is hiring threads with company, roles, location, salary, tech, and apply link.
+Takes months (or latest) and optional keyword, remote, and visa filters, and returns one row per job post from the Hacker News Who is hiring threads with company, company domain, roles, location, salary, tech, apply link, and the hiring system behind the apply link.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

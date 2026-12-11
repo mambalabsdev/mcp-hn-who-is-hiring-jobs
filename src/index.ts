@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search HN Who is hiring",
     description:
-      "Read the monthly Hacker News \"Ask HN: Who is hiring?\" threads for the latest or chosen months and return one row per job post with company, roles, location, remote, visa sponsorship, employment type, salary, tech, apply link, and post text. Filter by keyword, remote, or visa.",
+      "Read the monthly Hacker News \"Ask HN: Who is hiring?\" threads for the latest or chosen months and return one row per job post with company, roles, location, remote, visa sponsorship, employment type, salary, tech, apply link with the hiring system behind it (apply_ats), company domain, and post text. Filter by keyword, remote, or visa.",
     annotations: {
       title: "Search HN Who is hiring",
       readOnlyHint: true,
