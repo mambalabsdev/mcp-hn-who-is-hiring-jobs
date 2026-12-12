@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-hn-who-is-hiring-jobs",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Hacker News Who Is Hiring Jobs: job posts from the monthly HN hiring threads as rows.",
   "author": {
     "name": "Mamba Labs"
